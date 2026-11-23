@@ -30,7 +30,7 @@
     });
   }
 
-  const revealTargets = document.querySelectorAll(".pillar, .service, .process-card, .contact-form, .location-card, .section-photo, .hero-visual, .edu-card, .article-card, .video-card, .sparq-card");
+  const revealTargets = document.querySelectorAll(".pillar, .service, .process-card, .contact-form, .location-card, .section-photo, .hero-visual, .edu-card, .article-card, .video-card, .sparq-card, .credentials-column, .ce-card");
   revealTargets.forEach(function (el) { el.classList.add("reveal"); });
 
   if ("IntersectionObserver" in window) {
