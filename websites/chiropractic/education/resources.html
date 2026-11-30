@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Patient resources from Dr. Jonathon Ross — trusted guides and information on functional neurology, chiropractic care, movement, and recovery.">
+  <meta name="theme-color" content="#000000">
+  <title>Patient Resources | Dr. Jonathon Ross</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .resource-category {
+      margin-bottom: 4rem;
+    }
+    .resource-category:last-child {
+      margin-bottom: 0;
+    }
+    .resource-category h3 {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0 0 1.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 2px solid var(--color-border);
+    }
+    .resource-list {
+      display: grid;
+      gap: 1.25rem;
+    }
+    .resource-item {
+      padding: 1.5rem;
+      background: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      border-left: 3px solid var(--color-blue);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .resource-item:hover {
+      transform: translateX(3px);
+      box-shadow: var(--shadow-sm);
+    }
+    .resource-item:nth-child(3n + 1) {
+      border-left-color: var(--color-pink);
+    }
+    .resource-item:nth-child(3n + 2) {
+      border-left-color: var(--color-green);
+    }
+    .resource-type {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.25rem 0.625rem;
+      background: var(--color-mist);
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+      color: var(--color-slate);
+    }
+    .resource-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 0 0 0.5rem;
+    }
+    .resource-title a {
+      color: var(--color-ink);
+      text-decoration: none;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.2s;
+    }
+    .resource-title a:hover {
+      border-bottom-color: var(--color-blue);
+    }
+    .resource-description {
+      margin: 0;
+      color: var(--color-slate);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+    }
+    .page-intro {
+      max-width: 48rem;
+      margin: 2rem 0 0;
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      color: var(--color-slate);
+    }
+    .disclaimer {
+      margin-top: 3rem;
+      padding: 1.5rem;
+      background: var(--color-mist);
+      border-radius: var(--radius-md);
+      border-left: 3px solid var(--color-blue);
+    }
+    .disclaimer p {
+      margin: 0;
+      font-size: 0.9375rem;
+      color: var(--color-slate);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="../" class="logo" aria-label="Dr. Jonathon Ross home">
+        <img class="logo-mark" src="../images/brain-mark.png" alt="" width="48" height="48">
+        <span class="logo-name">Dr. Jonathon Ross</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../#approach">Approach</a>
+        <a href="../#services">Services</a>
+        <a href="./" aria-current="page">Education</a>
+        <a href="../#locations">Locations</a>
+        <a href="../#book" class="nav-cta">Book a Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-label">Patient Resources</p>
+        <h1>Trusted information to support your care</h1>
+        <p class="page-hero-lead">
+          Guides, articles, and resources on functional neurology, movement, concussion recovery, 
+          and brain-body health—curated for patients.
+        </p>
+        <p class="page-intro">
+          <strong>Note:</strong> A listing here does not constitute a medical referral. These are educational 
+          resources I find helpful for understanding the conditions I treat. Always discuss treatment options 
+          with your healthcare provider.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        
+        <!-- Start Here -->
+        <div class="resource-category" id="start-here">
+          <h3>Start Here</h3>
+          <div class="resource-list">
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.neurosymptoms.org/" target="_blank" rel="noopener noreferrer">
+                  Neurosymptoms.org — Understanding Functional Neurological Disorder
+                </a>
+              </h4>
+              <p class="resource-description">
+                Comprehensive patient guide written by neurologists. Covers FND symptoms, diagnosis, and treatment approaches.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.completeconcussions.com/concussion-education" target="_blank" rel="noopener noreferrer">
+                  Complete Concussions — Concussion Education Hub
+                </a>
+              </h4>
+              <p class="resource-description">
+                Evidence-based concussion information, recovery timelines, and what to expect during rehabilitation.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.movementdisordersociety.org/MDS/About/Movement-Disorders-Overview/Functional-Movement-Disorder.htm" target="_blank" rel="noopener noreferrer">
+                  Movement Disorder Society — Functional Movement Disorder
+                </a>
+              </h4>
+              <p class="resource-description">
+                Professional society overview of functional movement disorders, symptoms, and treatment pathways.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">PDF</span>
+              <h4 class="resource-title">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  Dr. Ross Patient Handout: Brain-Body Connection
+                </a>
+              </h4>
+              <p class="resource-description">
+                Printable 2-page guide explaining how your nervous system, movement, and symptoms are connected.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- By Condition -->
+        <div class="resource-category" id="by-condition">
+          <h3>By Condition</h3>
+          <div class="resource-list">
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.neurosymptoms.org/en/symptoms/dizziness/" target="_blank" rel="noopener noreferrer">
+                  Dizziness & Balance Problems
+                </a>
+              </h4>
+              <p class="resource-description">
+                Neurosymptoms.org guide on vestibular symptoms, vertigo, and balance issues related to neurological function.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.neurosymptoms.org/en/symptoms/headache/" target="_blank" rel="noopener noreferrer">
+                  Chronic Headaches & Migraines
+                </a>
+              </h4>
+              <p class="resource-description">
+                Understanding persistent headaches, their neurological basis, and what can help beyond medication.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.neurosymptoms.org/en/symptoms/weakness/" target="_blank" rel="noopener noreferrer">
+                  Functional Weakness & Fatigue
+                </a>
+              </h4>
+              <p class="resource-description">
+                Why weakness and fatigue can persist even when tests are normal—and how functional approaches help.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.neurosymptoms.org/en/symptoms/tremor/" target="_blank" rel="noopener noreferrer">
+                  Tremors & Involuntary Movements
+                </a>
+              </h4>
+              <p class="resource-description">
+                Patient information on functional tremors, jerks, and twitches—what they are and how they're treated.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.neurosymptoms.org/en/symptoms/pain/" target="_blank" rel="noopener noreferrer">
+                  Chronic Pain & Nervous System Sensitivity
+                </a>
+              </h4>
+              <p class="resource-description">
+                How the nervous system amplifies pain signals—and strategies to calm that response.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.neurosymptoms.org/en/symptoms/cognition/" target="_blank" rel="noopener noreferrer">
+                  Brain Fog, Memory & Concentration Issues
+                </a>
+              </h4>
+              <p class="resource-description">
+                Cognitive symptoms after concussion, illness, or stress—and what helps restore mental clarity.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Movement & Exercise -->
+        <div class="resource-category" id="movement-exercise">
+          <h3>Movement & Exercise</h3>
+          <div class="resource-list">
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.functionalmovement.com/" target="_blank" rel="noopener noreferrer">
+                  Functional Movement Systems
+                </a>
+              </h4>
+              <p class="resource-description">
+                Resources on functional movement screening, corrective exercise, and movement quality assessment.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Video</span>
+              <h4 class="resource-title">
+                <a href="https://www.youtube.com/watch?v=4BOTvaRaDjI" target="_blank" rel="noopener noreferrer">
+                  The Science of Movement — TED Talk
+                </a>
+              </h4>
+              <p class="resource-description">
+                Clear explanation of how the brain controls movement and why retraining patterns matters.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.completeconcussions.com/post-concussion-exercise" target="_blank" rel="noopener noreferrer">
+                  Post-Concussion Exercise Guidelines
+                </a>
+              </h4>
+              <p class="resource-description">
+                When and how to safely return to exercise after a concussion—including graduated protocols.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">PDF</span>
+              <h4 class="resource-title">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  Daily Movement Reset Routine
+                </a>
+              </h4>
+              <p class="resource-description">
+                Simple 10-minute sequence for desk workers to reduce strain and restore better movement patterns.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brain Health & Neurology -->
+        <div class="resource-category" id="brain-health">
+          <h3>Brain Health & Neurology</h3>
+          <div class="resource-list">
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.acnb.org/what-is-functional-neurology" target="_blank" rel="noopener noreferrer">
+                  What is Functional Neurology?
+                </a>
+              </h4>
+              <p class="resource-description">
+                American Chiropractic Neurology Board overview of functional neurology assessment and care.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Video</span>
+              <h4 class="resource-title">
+                <a href="https://www.youtube.com/watch?v=J00w7rA-sOY" target="_blank" rel="noopener noreferrer">
+                  Neuroplasticity Explained — SciShow
+                </a>
+              </h4>
+              <p class="resource-description">
+                Short, plain-language video on how the brain rewires itself and what that means for recovery.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://brainhealth.utdallas.edu/resources/" target="_blank" rel="noopener noreferrer">
+                  Center for BrainHealth — Patient Resources
+                </a>
+              </h4>
+              <p class="resource-description">
+                Evidence-based strategies for cognitive health, aging, and brain resilience.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.neurosymptoms.org/en/symptoms/dissociation/" target="_blank" rel="noopener noreferrer">
+                  Dissociation & Depersonalization
+                </a>
+              </h4>
+              <p class="resource-description">
+                Understanding dissociative symptoms and how they relate to nervous system dysregulation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recovery & Self-Management -->
+        <div class="resource-category" id="recovery-tools">
+          <h3>Recovery & Self-Management</h3>
+          <div class="resource-list">
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.youtube.com/watch?v=aXvian1gKgM" target="_blank" rel="noopener noreferrer">
+                  Breathing Techniques for Nervous System Regulation
+                </a>
+              </h4>
+              <p class="resource-description">
+                Guided breathwork video to help calm the autonomic nervous system during stress or recovery.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.neurosymptoms.org/en/treatment/pacing/" target="_blank" rel="noopener noreferrer">
+                  Pacing & Energy Management
+                </a>
+              </h4>
+              <p class="resource-description">
+                Strategies to avoid boom-and-bust cycles when recovering from fatigue, pain, or concussion.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Website</span>
+              <h4 class="resource-title">
+                <a href="https://www.headway.org.uk/about-brain-injury/individuals/effects-of-brain-injury/" target="_blank" rel="noopener noreferrer">
+                  Headway UK — Effects of Brain Injury
+                </a>
+              </h4>
+              <p class="resource-description">
+                Comprehensive guide to cognitive, physical, and emotional effects after brain injury—and coping strategies.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">PDF</span>
+              <h4 class="resource-title">
+                <a href="#" target="_blank" rel="noopener noreferrer">
+                  Sleep & Recovery Optimization Guide
+                </a>
+              </h4>
+              <p class="resource-description">
+                Evidence-based strategies to improve sleep quality and support nervous system recovery.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Books & Reading -->
+        <div class="resource-category" id="books">
+          <h3>Recommended Reading</h3>
+          <div class="resource-list">
+            <div class="resource-item">
+              <span class="resource-type">Book</span>
+              <h4 class="resource-title">
+                <a href="https://www.amazon.com/Body-Keeps-Score-Healing-Trauma/dp/0143127748" target="_blank" rel="noopener noreferrer">
+                  <em>The Body Keeps the Score</em> by Bessel van der Kolk
+                </a>
+              </h4>
+              <p class="resource-description">
+                How trauma lives in the body and nervous system—and pathways to healing.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Book</span>
+              <h4 class="resource-title">
+                <a href="https://www.amazon.com/Brain-That-Changes-Itself-Frontiers/dp/0143113100" target="_blank" rel="noopener noreferrer">
+                  <em>The Brain That Changes Itself</em> by Norman Doidge
+                </a>
+              </h4>
+              <p class="resource-description">
+                Stories of neuroplasticity and brain recovery—accessible and inspiring for patients.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Book</span>
+              <h4 class="resource-title">
+                <a href="https://www.amazon.com/Why-We-Sleep-Unlocking-Dreams/dp/1501144316" target="_blank" rel="noopener noreferrer">
+                  <em>Why We Sleep</em> by Matthew Walker
+                </a>
+              </h4>
+              <p class="resource-description">
+                The science of sleep and its critical role in recovery, brain health, and longevity.
+              </p>
+            </div>
+
+            <div class="resource-item">
+              <span class="resource-type">Book</span>
+              <h4 class="resource-title">
+                <a href="https://www.amazon.com/Explain-Pain-David-Butler/dp/0987342657" target="_blank" rel="noopener noreferrer">
+                  <em>Explain Pain</em> by David Butler & Lorimer Moseley
+                </a>
+              </h4>
+              <p class="resource-description">
+                How pain works in the nervous system—written for patients to understand their own experience.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Disclaimer -->
+        <div class="disclaimer">
+          <p>
+            <strong>Disclaimer:</strong> These resources are for educational purposes only and do not replace 
+            medical advice. A link here is not a referral or endorsement. Always consult with your healthcare 
+            provider before starting any treatment or exercise program.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container edu-bottom-cta">
+        <h2>Questions about these resources?</h2>
+        <p>Bring them to your appointment. These materials work best when discussed in the context of your care.</p>
+        <a href="../#book" class="btn btn-primary">Book a visit</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-name">Dr. Jonathon Ross</span>
+        <p>Functional neurology &amp; functional movement chiropractic care in Toronto</p>
+        <p style="margin-top: 0.5rem; font-size: 0.875rem; opacity: 0.8;">Helping you understand your body and heal for the long term</p>
+      </div>
+      <div class="footer-links">
+        <a href="./">Education</a>
+        <a href="../#locations">Locations</a>
+        <a href="mailto:drjonathonross@gmail.com">Email</a>
+        <a href="../#book">Book</a>
+      </div>
+        <div class="social-links social-links--footer" aria-label="Social media">
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm11 1.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.94 8.5H3.56V21h3.38V8.5zM5.25 3A2.12 2.12 0 1 0 5.26 7.24 2.12 2.12 0 0 0 5.25 3zM21 21h-3.37v-6.52c0-1.56-.03-3.56-2.17-3.56-2.17 0-2.5 1.7-2.5 3.45V21H9.58V8.5h3.24v1.71h.05c.45-.86 1.56-1.77 3.21-1.77 3.43 0 4.06 2.26 4.06 5.2V21z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12.2s0-3.1-.39-4.5a2.9 2.9 0 0 0-2.05-2.05C18.2 5.2 12 5.2 12 5.2s-6.2 0-8.56.45A2.9 2.9 0 0 0 1.4 7.7C1 9.1 1 12.2 1 12.2s0 3.1.39 4.5a2.9 2.9 0 0 0 2.05 2.05C5.8 19.2 12 19.2 12 19.2s6.2 0 8.56-.45a2.9 2.9 0 0 0 2.05-2.05c.39-1.4.39-4.5.39-4.5zM9.75 15.5v-6.6l5.7 3.3-5.7 3.3z"/></svg>
+          </a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-6.78 7.75L22.9 22h-6.55l-5.13-6.7L5.4 22H2.28l7.25-8.29L1.4 2h6.7l4.63 6.14L18.9 2zm-1.15 18h1.82L6.4 3.9H4.45L17.75 20z"/></svg>
+          </a>
+        </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Dr. Jonathon Ross. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
