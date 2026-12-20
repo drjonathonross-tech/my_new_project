@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Exercise library from Dr. Jonathon Ross — general education for patients to revisit assigned exercises.">
+  <meta name="theme-color" content="#000000">
+  <title>Exercise library | Dr. Jonathon Ross</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="../../" class="logo" aria-label="Dr. Jonathon Ross home">
+        <img class="logo-mark" src="../../images/brain-mark.png" alt="" width="48" height="48">
+        <span class="logo-name">Dr. Jonathon Ross</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="../../#approach">Approach</a>
+        <a href="../">Education</a>
+        <a href="../../#locations">Locations</a>
+        <a href="../../#book" class="nav-cta">Book a Visit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="section-label">Move between visits</p>
+        <h1>Exercise library</h1>
+        <p class="page-hero-lead">
+          Search general exercise pages and reopen ones your clinician assigned.
+          This library is not a rehab plan and does not include personal doses.
+        </p>
+        <p class="draft-banner">Placeholder entries only. Exercises, text, and videos stay unpublished until you approve them.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form class="library-filters" id="library-filters" role="search">
+          <label class="library-search-label" for="exercise-search">Search exercises</label>
+          <input id="exercise-search" name="q" type="search" placeholder="Search by name or description" autocomplete="off">
+
+          <fieldset>
+            <legend>Body region</legend>
+            <div class="filter-row" id="region-filters">
+              <button type="button" class="filter-chip is-active" data-filter="region" data-value="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-chip" data-filter="region" data-value="neck" aria-pressed="false">Neck</button>
+              <button type="button" class="filter-chip" data-filter="region" data-value="shoulder" aria-pressed="false">Shoulder</button>
+              <button type="button" class="filter-chip" data-filter="region" data-value="spine" aria-pressed="false">Spine</button>
+              <button type="button" class="filter-chip" data-filter="region" data-value="hip" aria-pressed="false">Hip</button>
+              <button type="button" class="filter-chip" data-filter="region" data-value="knee" aria-pressed="false">Knee</button>
+              <button type="button" class="filter-chip" data-filter="region" data-value="other" aria-pressed="false">Other</button>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Equipment</legend>
+            <div class="filter-row" id="equipment-filters">
+              <button type="button" class="filter-chip is-active" data-filter="equipment" data-value="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-chip" data-filter="equipment" data-value="none" aria-pressed="false">None</button>
+              <button type="button" class="filter-chip" data-filter="equipment" data-value="band" aria-pressed="false">Band</button>
+              <button type="button" class="filter-chip" data-filter="equipment" data-value="chair" aria-pressed="false">Chair</button>
+              <button type="button" class="filter-chip" data-filter="equipment" data-value="wall" aria-pressed="false">Wall</button>
+              <button type="button" class="filter-chip" data-filter="equipment" data-value="other" aria-pressed="false">Other</button>
+            </div>
+          </fieldset>
+        </form>
+
+        <p class="library-status" id="library-status" aria-live="polite">Loading exercises…</p>
+        <div class="exercise-grid" id="exercise-grid"></div>
+        <p class="library-note">
+          General education only. Follow the exercises your clinician assigned. This is not a rehab plan.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-name">Dr. Jonathon Ross</span>
+        <p>Functional neurology &amp; functional movement chiropractic care · Toronto</p>
+      </div>
+      <div class="footer-links">
+        <a href="../">Education</a>
+        <a href="../../#locations">Locations</a>
+        <a href="mailto:drjonathonross@gmail.com">Email</a>
+        <a href="../../#book">Book</a>
+      </div>
+        <div class="social-links social-links--footer" aria-label="Social media">
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm11 1.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.94 8.5H3.56V21h3.38V8.5zM5.25 3A2.12 2.12 0 1 0 5.26 7.24 2.12 2.12 0 0 0 5.25 3zM21 21h-3.37v-6.52c0-1.56-.03-3.56-2.17-3.56-2.17 0-2.5 1.7-2.5 3.45V21H9.58V8.5h3.24v1.71h.05c.45-.86 1.56-1.77 3.21-1.77 3.43 0 4.06 2.26 4.06 5.2V21z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 12.2s0-3.1-.39-4.5a2.9 2.9 0 0 0-2.05-2.05C18.2 5.2 12 5.2 12 5.2s-6.2 0-8.56.45A2.9 2.9 0 0 0 1.4 7.7C1 9.1 1 12.2 1 12.2s0 3.1.39 4.5a2.9 2.9 0 0 0 2.05 2.05C5.8 19.2 12 19.2 12 19.2s6.2 0 8.56-.45a2.9 2.9 0 0 0 2.05-2.05c.39-1.4.39-4.5.39-4.5zM9.75 15.5v-6.6l5.7 3.3-5.7 3.3z"/></svg>
+          </a>
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.9 2H22l-6.78 7.75L22.9 22h-6.55l-5.13-6.7L5.4 22H2.28l7.25-8.29L1.4 2h6.7l4.63 6.14L18.9 2zm-1.15 18h1.82L6.4 3.9H4.45L17.75 20z"/></svg>
+          </a>
+        </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Dr. Jonathon Ross. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../../script.js"></script>
+</body>
+</html>

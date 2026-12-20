@@ -1,0 +1,50 @@
+{
+  "disclaimer": "General education only. Follow the exercises your clinician assigned. This library is not a rehab plan.",
+  "exercises": [
+    {
+      "id": "placeholder-1",
+      "name": "Placeholder exercise 1",
+      "description": "A sample entry so you can review the card layout, filters, and shareable link.",
+      "bodyRegion": "neck",
+      "equipment": "none",
+      "thumbnail": "",
+      "videoUrl": "",
+      "purpose": "Placeholder text. Add the approved purpose after you choose the exercise.",
+      "startingPosition": "Placeholder text. Add the approved starting position after you choose the exercise.",
+      "cues": [
+        "Placeholder cue. Replace with approved plain-language cues.",
+        "Do not add personal doses or prescriptions here."
+      ]
+    },
+    {
+      "id": "placeholder-2",
+      "name": "Placeholder exercise 2",
+      "description": "A second sample entry with a different body region and equipment filter.",
+      "bodyRegion": "shoulder",
+      "equipment": "band",
+      "thumbnail": "",
+      "videoUrl": "",
+      "purpose": "Placeholder text. Add the approved purpose after you choose the exercise.",
+      "startingPosition": "Placeholder text. Add the approved starting position after you choose the exercise.",
+      "cues": [
+        "Placeholder cue. Replace with approved plain-language cues.",
+        "Use this page only if your clinician assigned this exercise."
+      ]
+    },
+    {
+      "id": "placeholder-3",
+      "name": "Placeholder exercise 3",
+      "description": "A third sample entry so search and filters can be checked on mobile and desktop.",
+      "bodyRegion": "hip",
+      "equipment": "chair",
+      "thumbnail": "",
+      "videoUrl": "",
+      "purpose": "Placeholder text. Add the approved purpose after you choose the exercise.",
+      "startingPosition": "Placeholder text. Add the approved starting position after you choose the exercise.",
+      "cues": [
+        "Placeholder cue. Replace with approved plain-language cues.",
+        "This page is general education, not a personal plan."
+      ]
+    }
+  ]
+}
